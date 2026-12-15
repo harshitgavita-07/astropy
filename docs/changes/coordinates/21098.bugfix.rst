@@ -1,0 +1,3 @@
+Fixed ``offset_by`` returning a scalar latitude when only the longitude was an
+array, and raising ``TypeError`` for an array of distances when the starting
+point was at a pole. Both results now follow numpy broadcasting as documented.
